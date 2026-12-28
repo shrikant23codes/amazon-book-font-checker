@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon.in Book Font Checker",
+  "version": "1.0.0",
+  "description": "Checks Amazon.in book reviews on demand to warn if buyers report small or hard-to-read font.",
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Check book font size",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
