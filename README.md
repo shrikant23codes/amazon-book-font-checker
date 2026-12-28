@@ -4,6 +4,12 @@ A minimal, on-demand Chrome Extension (Manifest V3) that checks book reviews on 
 
 Nothing runs automatically while you browse — it only checks when you click the extension icon.
 
+## Screenshots
+
+| Small font reported | No small font issues found |
+| :---: | :---: |
+| <img src="screenshots/warning.png" alt="Small font reported warning dialog" width="340" /> | <img src="screenshots/clear.png" alt="No small font issues found dialog" width="340" /> |
+
 ## How it works
 
 1. Open any book page on `amazon.in`.
