@@ -4,6 +4,8 @@ A minimal, on-demand Chrome Extension (Manifest V3) that checks book reviews on 
 
 Nothing runs automatically while you browse — it only checks when you click the extension icon.
 
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/amazonin-book-font-checke/lfmjlnphgbegflohmelcmibokjbpldhg)**
+
 ## Screenshots
 
 | Small font reported | No small font issues found |
@@ -21,7 +23,13 @@ Nothing runs automatically while you browse — it only checks when you click th
 
 Click the extension icon again to toggle the dialog closed.
 
-## Install locally
+## Install
+
+### Chrome Web Store
+
+Install directly from the [Chrome Web Store](https://chromewebstore.google.com/detail/amazonin-book-font-checke/lfmjlnphgbegflohmelcmibokjbpldhg).
+
+### Locally (for development)
 
 1. Open `chrome://extensions` in Chrome.
 2. Enable **Developer mode** (top-right toggle).
